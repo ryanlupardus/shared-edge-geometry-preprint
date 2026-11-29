@@ -1,0 +1,5 @@
+# AI assistance
+
+The project records document use of OpenAI Codex for mathematical investigation and reconstruction, proof development and checking, certificate verification and code, prior-art comparison, and manuscript drafting and editing. The computational supplement uses three exact verification methods. The first two share mathematical ingredients. The third checks explicit rational witnesses through certified vertex enclosures. The method distinction does not establish independent human review.
+
+Ryan Lupardus originated the geometric hypothesis, directed the investigation, selected subsequent research directions, and commissioned the AI-assisted work. His assessment relies primarily on the documented audits, mathematical derivations, and exact replay evidence. He does not claim complete personal verification of the proofs or implementations and accepts responsibility for accurately reporting the research process, evidence, attribution, AI assistance, and limitations. Publication priority remains uncertain. External human specialist review and formal peer review have not occurred.

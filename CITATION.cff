@@ -1,0 +1,40 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite the archival research report and the exact supplement used.",
+  "title": "When do adjacent angles certify a ring of regular polygons? — exact certificate supplement",
+  "type": "dataset",
+  "version": "v1.0.0-report",
+  "authors": [
+    {
+      "family-names": "Lupardus",
+      "given-names": "Ryan",
+      "affiliation": "Vajraya Labs",
+      "website": "https://vajraya.com"
+    }
+  ],
+  "keywords": [
+    "discrete geometry",
+    "regular polygons",
+    "polygon packing",
+    "finite coronas",
+    "local-to-global criteria",
+    "exact geometric computation"
+  ],
+  "preferred-citation": {
+    "type": "report",
+    "title": "When do adjacent angles certify a ring of regular polygons?",
+    "authors": [
+      {
+        "family-names": "Lupardus",
+        "given-names": "Ryan",
+        "affiliation": "Vajraya Labs",
+        "website": "https://vajraya.com"
+      }
+    ],
+    "version": "v1.0.0-report",
+    "publisher": {
+      "name": "Vajraya Labs",
+      "website": "https://vajraya.com"
+    }
+  }
+}

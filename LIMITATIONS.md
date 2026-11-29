@@ -1,0 +1,7 @@
+# Scope and limitations
+
+The analytical claims apply to prescribed planar, convex, regular, full-edge unit-side attachments with every seed side occupied. A packing allows shared boundaries. Checking only occupied adjacent pairs on a partial ring can fail, as shown by the dodecagon example in §5. Realizability of a whole-plane tiling and completion of a partial configuration are outside the result.
+
+The sharp cutoff and the distance-two reduction have analytical proofs. The full exceptional frontier and the exclusion of boundary-only contacts in the exceptional range use exact endpoint checks combined with analytic nesting and coverage. Two verification methods share the Minkowski-support predicate. The third uses explicit rational geometric witnesses and certified vertex intervals. All three use the same model, frontier data or proposed endpoints, and coverage argument.
+
+The paper states a classification for finite polygon rings. The known dodecagon seam and four saturated overlap examples are attributed in the manuscript and prior-art note. The bounded internal comparison leaves material uncertainty about both priority and equivalent formulations in the literature. The research report records internal AI-assisted checks. The author relies on those records and does not claim complete personal verification. External human specialist review and formal peer review have not occurred.
